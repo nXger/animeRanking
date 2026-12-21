@@ -1,0 +1,19 @@
+{
+  "id": "polka-tracker",
+  "name": "Полка — трекер просмотра",
+  "short_name": "Полка",
+  "description": "Личный трекер аниме, фильмов и сериалов: разделы, подразделы, примерные даты, сезоны и серии, статистика. Работает офлайн.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0918",
+  "theme_color": "#0d0b1c",
+  "categories": ["entertainment", "productivity"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
